@@ -1,0 +1,31 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js & OpenNext Cloudflare
+/.next/
+/out/
+/.open-next/
+/.wrangler/
+/build
+
+# Environment & Secrets
+.env
+.env*.local
+.dev.vars
+
+# Drizzle generated seed / local sqlite artifacts
+scripts/seed.sql
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs & OS
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+next-env.d.ts
