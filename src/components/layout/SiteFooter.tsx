@@ -134,10 +134,15 @@ export function SiteFooter({ settings }: { settings: PublicCompanySettings }) {
               ? "Hak cipta dilindungi. Tanpa testimoni atau sertifikat fiktif."
               : "All rights reserved. Zero fabricated testimonials or certificates."}
           </div>
-          <div>
-            {locale === "id"
-              ? "Metodologi Karbon: GLEC v3.2 & UK DESNZ 2025 (Estimasi)"
-              : "Carbon Methodology: GLEC v3.2 & UK DESNZ 2025 (Estimate)"}
+          <div className="flex items-center gap-4">
+            <span>
+              {locale === "id"
+                ? "Metodologi Karbon: GLEC v3.2 & UK DESNZ 2025 (Estimasi)"
+                : "Carbon Methodology: GLEC v3.2 & UK DESNZ 2025 (Estimate)"}
+            </span>
+            <Link href="/admin/login" className="text-slate-400 underline-offset-2 hover:text-white hover:underline">
+              CEO Admin
+            </Link>
           </div>
         </div>
       </div>
