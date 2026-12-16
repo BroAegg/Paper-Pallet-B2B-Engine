@@ -140,23 +140,23 @@ export default async function AdminDashboardPage() {
 
           <Link
             href="/admin/crm"
-            className="group rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs transition-all hover:border-amber-500 hover:shadow-md"
+            className="group rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs transition-all hover:border-blue-600 hover:shadow-md"
           >
             <div className="flex items-center justify-between">
               <Users className="h-6 w-6 text-emerald-700" />
-              <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-bold text-amber-800">
-                <AlertTriangle className="h-3 w-3" /> Fase D
+              <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2 py-0.5 text-[10px] font-bold text-emerald-800">
+                <ShieldCheck className="h-3 w-3" /> Live
               </span>
             </div>
             <h2 className="mt-3 text-base font-bold text-slate-900 group-hover:text-blue-700">
               Anti-Turnover Multi-Threading CRM &amp; Digital Sales Room
             </h2>
             <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
-              Pelacakan 5 kursi Buying Committee, filter Fast-Track Cashflow Zona 1–3, dan publikasi
-              Digital Sales Room ber-PIN 6 digit (`/room/[slug]`) pada Fase D.
+              Pelacakan 5 kursi Buying Committee, peringatan merah Single-Thread Risk, filter
+              Fast-Track Cashflow Zona 1–3, dan publikasi Digital Sales Room ber-PIN 6 digit.
             </p>
-            <div className="mt-4 inline-flex items-center gap-1 text-xs font-bold text-slate-700">
-              Lihat Preview CRM <ArrowRight className="h-3.5 w-3.5" />
+            <div className="mt-4 inline-flex items-center gap-1 text-xs font-bold text-blue-700">
+              Buka Multi-Threading CRM <ArrowRight className="h-3.5 w-3.5" />
             </div>
           </Link>
         </div>
